@@ -1,0 +1,19 @@
+κ,x0,метод,итерации,статус
+1,[4. 3.],Constant,1,success
+1,[4. 3.],Armijo,1,success
+1,[4. 3.],Wolfe,1,success
+1,[-3.  2.],Constant,1,success
+1,[-3.  2.],Armijo,1,success
+1,[-3.  2.],Wolfe,1,success
+10,[4. 3.],Constant,36,success
+10,[4. 3.],Armijo,19,success
+10,[4. 3.],Wolfe,4,success
+10,[-3.  2.],Constant,37,success
+10,[-3.  2.],Armijo,19,success
+10,[-3.  2.],Wolfe,3,success
+50,[4. 3.],Constant,106,success
+50,[4. 3.],Armijo,57,success
+50,[4. 3.],Wolfe,3,success
+50,[-3.  2.],Constant,112,success
+50,[-3.  2.],Armijo,62,success
+50,[-3.  2.],Wolfe,3,success

@@ -1,0 +1,12 @@
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+pytest==9.2.0
+threadpoolctl==3.6.0
+nbformat==5.11.1
+ipykernel==7.4.0
+ipython==9.18.1
+jupyter_client==8.10.0
+pyzmq==27.3.0

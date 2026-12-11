@@ -1,0 +1,4 @@
+dataset,url,path,bytes,sha256,schema,method
+LIBSVM/w8a,https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary/w8a,data/w8a,3478238,6a9fa8fd5f524303240a5db07d4b3d4a51e8b7b4b20a914105d8e3e8c81640f2,"49749x300; 579586 nnz; float64 CSR, labels ±1","Official LIBSVM train file, no row/feature reduction"
+LIBSVM/gisette_scale.bz2,https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary/gisette_scale.bz2,data/gisette_scale.bz2,21902461,26d95cd35c9c51d1b25f5741dc95c0482278aab85a90f1920aa6152616b23d41,"6000x5000; 29729997 nnz; float64 CSR, labels ±1","Official LIBSVM train file, no row/feature reduction"
+LIBSVM/real-sim.bz2,https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary/real-sim.bz2,data/real-sim.bz2,35214832,7cd52374f55ce62e803ef33ca1c44689427c23d481eff64026f8ba9f53b8cc27,"72309x20958; 3709083 nnz; float64 CSR, labels ±1","Official LIBSVM train file, no row/feature reduction"
