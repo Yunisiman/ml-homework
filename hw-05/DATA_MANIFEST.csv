@@ -1,0 +1,8 @@
+﻿Путь в исходном ZIP,Байт,SHA-256,Строки,Столбцы,В комплекте
+datasets/cars.csv,53645,6881e11a455c606520e5d1ccbadf00381cf12a165f848e12898b5e6c72a18ba7,1728,7,да
+datasets/HomeCredit/application_train.csv,166133370,52e96b895b1112e1c853f670e58372719c8441c5ed1c57ac2f7fad559d784f5f,307511,122,нет
+datasets/HomeCredit/homeCredit_columns_description.csv,37383,eef7665398228a80f7367c9258220c5fbe1038f3f54094244f354d54e2d4fb03,219,5,нет
+datasets/mushrooms.csv,382129,0df7573924b7a06785dbd7f1ed95db39e690ee13fd409da82b505afd77fdd7f2,8124,23,да
+datasets/mushrooms_agaricus-lepiota.names,6816,79e440566900901a5900febc1f3c9659e3746e306a5fa1aed4d084a1e4da76fd,,,да
+datasets/tic-tac-toe.csv,27002,30030c415831e484bec20edc847ba3a9806c9d2caa30c5579543d260955fa327,958,10,да
+datasets/user_knowledge.csv,12605,e90dc10741f1ad460294511ec71526e525c031b5b10aaac0ab0ec3bf7e9e71e7,403,6,да
