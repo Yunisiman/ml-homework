@@ -1,0 +1,21 @@
+{
+  "rows_before": 303,
+  "rows_after": 297,
+  "features": 22,
+  "best_linear_C": 1.0,
+  "linear_accuracy": 0.8666666666666667,
+  "best_rbf_C": 0.1,
+  "best_rbf_gamma": 0.01,
+  "rbf_accuracy": 0.85,
+  "unscaled_best_accuracy": 0.8666666666666667,
+  "unscaled_rbf_same_parameters_accuracy": 0.5333333333333333,
+  "top_features": {
+    "ca": 0.7931880081138146,
+    "oldpeak": 0.4986971468676537,
+    "sex": 0.42583041900134466,
+    "thal_7.0": 0.36071208350746087,
+    "cp_4.0": 0.3365354303840688,
+    "trestbps": 0.30317762475321464
+  },
+  "support_fraction_best_linear": 0.379746835443038
+}
