@@ -1,0 +1,2 @@
+dataset,url,path,bytes,sha256,schema,method
+Heart Cleveland,https://archive.ics.uci.edu/dataset/45/heart+disease,heart.csv,18461,a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8,303x14; 13 predictors plus diagnosis num=0..4; six missing rows,"User-supplied original heart.csv, unchanged bytes"
